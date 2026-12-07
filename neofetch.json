@@ -177,13 +177,13 @@
       {
         "left": {
           "key": "+++",
-          "value": "2,247,795",
+          "value": "2,247,855",
           "keyColor": "#188038, #81c995",
           "valueColor": "#188038, #81c995"
         },
         "right": {
           "key": "---",
-          "value": "137,150",
+          "value": "137,212",
           "keyColor": "#d93025, #f28b82",
           "valueColor": "#d93025, #f28b82"
         }
